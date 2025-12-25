@@ -94,7 +94,7 @@ const Movie = () =>{
                 {uniqueItems.map((movie) =>(
                     <div className="bg-white flex flex-col rounded-lg shadow-md  hover:shadow-lg ">
                         <div className="flex-1">
-                            <a href="#"><img  className="w-full h-60 object-cover rounded-t-lg" src={movie.Poster} alt="" /></a>
+                            <Link to={`/movie/${movie.imdbID}`}><img  className="w-full h-60 object-cover rounded-t-lg" src={movie.Poster} alt="" /></Link>
                             <p className="mb-6 mt-4 p-2 text-body"><b><span className="text-red-700">Title</span></b> - {movie.Title}</p>
                         </div>
 
