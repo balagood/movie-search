@@ -1,0 +1,39 @@
+@import "tailwindcss/preflight";
+@import "tailwindcss";
+@import "tailwindcss/utilities";
+/* Disable Tailwind’s margin/padding reset */
+/**:where(:not(html, body)),
+*::before,
+*::after {
+  margin: 0px;
+  padding: 0px;
+}*/
+
+*,
+*::before,
+*::after {
+  margin: revert-layer;
+  padding: revert-layer;
+  /* border: revert-layer; */
+}
+
+button{
+  background-color: revert-layer;
+  color: revert-layer;
+  border-radius: revert-layer;
+}
+
+a{
+  background-color: revert-layer;
+  color: revert-layer;
+  border-radius: revert-layer;
+}
+/* 🔹 Custom global styles */
+h1,h2 {
+  font-weight: bolder;
+}
+
+img{
+  max-width: revert-layer;
+  height: revert-layer;
+}
